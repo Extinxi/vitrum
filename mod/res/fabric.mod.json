@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "vitrum",
+  "version": "1.0.0",
+  "name": "Vitrum",
+  "description": "A glass look for Minecraft: smaller item menus, your real armour above the hearts, a thin XP bar, a clear chat and a simple F3 page.",
+  "authors": ["Extinxi"],
+  "contact": {"homepage": "https://github.com/Extinxi/vitrum", "issues": "https://github.com/Extinxi/vitrum/issues"},
+  "license": "LicenseRef-Vitrum-Personal-Use-1.0",
+  "environment": "client",
+  "mixins": ["vitrum.mixins.json"],
+  "depends": {"fabric-api": "*", "minecraft": "~26.4"}
+}

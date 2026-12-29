@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.0.0 (29 December 2026)
+
+First public version, for Minecraft 26.4.1 with Fabric.
+
+- Clear glass for every table, chest and trader, with thin white lines and a blurred world behind
+- Smaller item menus, with air around every item, and numbers that don't cover it
+- White outlines for empty places, arrows and plus signs
+- Small red hearts and golden apples, with the empty ones hidden
+- The armour you wear above the hearts, and a thin blue XP bar
+- A chat without dark boxes. Messages move up while a list of commands or emoji is open
+- Minecraft's own letters with a thinner, darker shadow
+- Death, advancement and statistics screens with smooth letters, and a blue Respawn button
+- A simple F3 page with headings you can open

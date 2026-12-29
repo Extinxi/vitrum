@@ -1,0 +1,1 @@
+{"providers": [{"type": "space", "advances": {" ": 4}}, {"type": "ttf", "file": "vitrum:regular.ttf", "size": 13, "oversample": 1, "shift": [0, 0]}, {"type": "reference", "id": "minecraft:default"}]}
