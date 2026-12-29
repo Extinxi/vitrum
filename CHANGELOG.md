@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 (29 December 2026)
+
+- One smooth font in the whole interface, also in the chat, item menus and descriptions
+- A smaller chat with more air, which ends before the hearts and the hotbar
+- Dark rounded glass behind OneClient's emoji picker
+- Big titles with a thin soft edge, and a score list on rounded glass
+- The crosshair is a dot, items in your hand are smaller, and flames stay lower
+- An interface hidden with F1 comes back when you open the next world
+- Tested together with the chat mod Chatting
+
 ## 1.0.0 (29 December 2026)
 
 First public version, for Minecraft 26.4.1 with Fabric.

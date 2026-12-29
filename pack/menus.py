@@ -54,6 +54,8 @@ for q, f, l in (('', ((116, 82, 226), 130), LINE), ('_highlighted', ((140, 108, 
 boxed('friends/toast_background', 160, 32, 7, CARD, LINE, 8); boxed('widget/slot_frame', 80, 80, 8, ((255, 255, 255), 10), LINE, 9)
 g = glass(160, 64, 7, CARD, LINE); g.alpha_composite(tint(strokes(160, 64, [[(9.5, 8.5), (9.5, 13.5)], [(9.5, 17), (9.5, 17.05)]], 2), GOLD)); put('toast/system', g, 160, 64, {"left": 17, "top": 30, "right": 8, "bottom": 8})
 o = Image.new('RGBA', (36, 15), (0, 0, 0, 0)); o.paste(glass(12, 4, 2, ((14, 18, 30), 150), (255, 0x55), sheen=0), (0, 2)); put('hud/locator_bar_background', o, 12, 5, {"left": 5, "right": 5, "top": 2, "bottom": 2})
+dot = Image.new('L', (360, 360), 0); ImageDraw.Draw(dot).ellipse((152, 152, 207, 207), fill=255)      # the crosshair: one dot, 7 pixels wide at GUI scale 3
+put('hud/crosshair', tint(dot.resize((45, 45), Image.LANCZOS), (255, 255, 255), 255), 15, 15)
 # ---- bundles
 S = 2
 put('container/bundle/slot_background', glass(24, 24, 5, SLOT, EDGE, 1), 24, 24, 7); put('container/bundle/slot_highlight_back', glass(24, 24, 5, ((255, 255, 255), 38), (255, 0), 1, sheen=0), 24, 24, 7)

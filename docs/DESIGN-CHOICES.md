@@ -18,13 +18,16 @@
 
 **No marker around the chosen item.** A bubble around it was heavy. A short line below it is enough.
 
-**Where Minecraft ends and modern begins.** OneClient's own menus helped here: system screens are smooth, and blocks and items stay pixelated. Vitrum draws the line at the moment the game stops.
+**Where Minecraft ends and modern begins.** OneClient's own menus helped here: what you read is smooth, and blocks and items stay pixelated. The first version kept Minecraft's letters in the chat and the item menus. Two fonts side by side looked unfinished, so now there is one rule: *text that speaks to you is smooth, and things that belong to the world have pixels.*
 
-- *While you play*, everything has Minecraft's letters and pixels: the chat, item names, numbers, hearts and every item menu. With smooth letters there, it stopped looking like Minecraft.
-- *When the game stops*, the letters are smooth: the death screen, advancements, statistics and questions like "Are you sure?". There the text is a message to you and not a part of the world.
-- *The F3 page* is a tool and has small numbers, so it is smooth too.
+- *Smooth*: menus, chat, titles, item descriptions, the score list and the F3 page.
+- *Pixels*: blocks, items, hearts and armour, the numbers on items, your level, and signs and names in the world.
 
-**A finer shadow.** The game's text shadow is a whole letter pixel wide and grey, which makes text look doubled. Here it is thinner and darker. The letters are the same, only cleaner.
+**A thin shadow.** The game's text shadow is a whole letter pixel wide, which makes text look doubled. Here it is thinner and darker. Big titles have a soft edge around them, because a shadow that grows with the letters becomes a second black title.
+
+**A chat you can ignore.** The game's chat is wide, lies close to the hearts and has a dark box. Here it is one size smaller, stops before the hotbar and has no box. The emoji picker is the exception: it covers the hotbar, so it needs dark glass behind it.
+
+**Room to see.** The crosshair is a dot, items in the hand are half their size, and flames start lower. All of it is still there, only less of it lies in front of the world.
 
 **One blue button.** On the death screen nearly everybody wants to respawn, so only that button has a colour.
 

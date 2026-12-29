@@ -26,21 +26,40 @@ public final class Small {
     public static float now = 1;
     /** True while an item screen is being drawn, at any size. */
     public static boolean menu;
-    /** True while a screen with smooth letters is being drawn: the ones that stop the game. While you play, the letters are Minecraft's own. */
+    /** True while signs and names in the world are prepared or drawn: they keep Minecraft's own letters. */
+    public static boolean world;
+    /** True while a full screen that stops the game is being drawn. Its text has no shadow. */
     public static boolean smooth;
-    private static final FontDescription[] UI = new FontDescription[9];
-    static { for (int i = 1; i < 9; i++) UI[i] = new FontDescription.Resource(Identifier.fromNamespaceAndPath("vitrum", "ui" + i)); }
+    private static final FontDescription[] UI = new FontDescription[13], BOLD = new FontDescription[13];
+    static { for (int i = 1; i < 13; i++) { UI[i] = font("ui" + i); BOLD[i] = font("bold_ui" + i); } }
+    /** Minecraft's own letters, for the numbers on items and the XP level. */
+    private static final FontDescription PIXEL = font("pixel");
+
+    private static FontDescription font(String name) { return new FontDescription.Resource(Identifier.fromNamespaceAndPath("vitrum", name)); }
+
+    public static Component pixels(String s) { return Component.literal(s).withStyle(st -> st.withFont(PIXEL)); }
 
     public static boolean stops(Screen s) {
         return s instanceof DeathScreen || s instanceof ConfirmScreen || s instanceof DisconnectedScreen || s instanceof StatsScreen || s instanceof AdvancementsScreen;
     }
 
     /** The smooth letters, made for the size they are drawn at so they stay sharp. */
-    public static FontDescription letters(float scale) { return UI[Math.clamp(Math.round(scale * Minecraft.getInstance().getWindow().getGuiScale()), 1, 8)]; }
+    public static FontDescription letters(float scale) { return UI[Math.clamp(Math.round(scale * Minecraft.getInstance().getWindow().getGuiScale()), 1, 12)]; }
+
+    /** Text with the smooth letters. Bold text gets real bold letters, where the game draws the same letter twice. */
+    public static Style smooth(Style st, float scale) {
+        if (!st.getFont().equals(FontDescription.DEFAULT)) return st;
+        FontDescription f = letters(scale);
+        if (!st.isBold()) return st.withFont(f);
+        for (int i = 1; i < 13; i++) if (UI[i] == f) return st.withFont(BOLD[i]).withBold(false);
+        return st;
+    }
+
+    /** The chat is one GUI size smaller, like the menus. */
+    public static float chatSize() { int gui = Minecraft.getInstance().getWindow().getGuiScale(); return gui >= 3 ? (gui - 1f) / gui : 1; }
 
     public static FormattedCharSequence smooth(FormattedCharSequence s, float scale) {
-        FontDescription f = letters(scale);
-        return sink -> s.accept((i, st, c) -> sink.accept(i, st.getFont().equals(FontDescription.DEFAULT) ? st.withFont(f).withShadowColor(0) : st, c));
+        return sink -> s.accept((i, st, c) -> sink.accept(i, smooth(st, scale), c));
     }
 
     /** How far the shadow of a letter goes, in whole screen pixels: 2 of 3 at GUI scale 3. */
@@ -112,7 +131,7 @@ public final class Small {
 
     /** The game's own numbers with a thin dark edge like the XP level, down to the right inside the item's place. */
     public static void count(GuiGraphicsExtractor g, Font font, String s, int x, int y) {
-        String dark = s.replaceAll("\u00a7.", "");
+        Component light = pixels(s), dark = pixels(s.replaceAll("\u00a7.", ""));
         int out = bar ? 3 : 1, left = x + 16 + out - font.width(dark), top = y + 8 + out;      // the hotbar has more room around each item
         g.pose().pushMatrix();
         if (item != 1) around(g, x, y, 1 / item);
@@ -122,7 +141,7 @@ public final class Small {
             g.text(font, dark, left, top, 0xFF000000, false);
             g.pose().popMatrix();
         }
-        g.text(font, s, left, top, 0xFFFFFFFF, false);
+        g.text(font, light, left, top, 0xFFFFFFFF, false);
         g.pose().popMatrix();
     }
 

@@ -1,6 +1,6 @@
 # Problems and fixes
 
-**The game doesn't start.** Check that you use Minecraft 26.4.1 and that Fabric API is in the `mods` folder. If it still fails, take `vitrum-1.0.0.jar` out. If the game starts without it, open an issue and name your other mods.
+**The game doesn't start.** Check that you use Minecraft 26.4.1 and that Fabric API is in the `mods` folder. If it still fails, take `vitrum-1.1.0.jar` out. If the game starts without it, open an issue and name your other mods.
 
 **Nothing has changed.** Look in **Options > Resource Packs**. Vitrum has to be on the right side. Then check that you put the files in the folder of the version you actually start: use the folder button next to **Launch**.
 
@@ -13,6 +13,8 @@
 **Lines are uneven or blurry.** The pictures are drawn for GUI scale 3. Try 3 in **Video Settings**, or 6 on a 4K screen.
 
 **Menus are too small.** Raise the GUI scale by one. Everything grows, also the hotbar.
+
+**The hotbar, your hand and everything else are gone.** F1 hides them. Press it again.
 
 **I want the normal F3 page.** Open **Show everything** on the page. Everything from the normal page is there.
 

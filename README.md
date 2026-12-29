@@ -27,10 +27,13 @@
 - **The hearts and hunger PvP players use.** Small bright red hearts and golden apples. The empty ones are hidden, so you see at once what you have left.
 - **Your real armour.** The pieces you wear stand above the hearts. An enchanted piece has its moving shine.
 - **A thin blue XP bar** that goes from dark to light, with your level above it.
-- **A clear chat.** No dark boxes behind messages, the line you write on or the emoji picker.
-- **Finer letters.** Text keeps Minecraft's own letters, with a thinner and darker shadow. It looks clean and still like Minecraft.
-- **Calm full screens.** The death, advancement and statistics screens have smooth letters. When you die, **Respawn** is the one blue button.
+- **A chat that stays out of the way.** Smaller text with air between the lines, no dark boxes, and it ends before the hearts and the hotbar. The emoji picker lies on dark glass.
+- **One font.** The same smooth letters in menus, chat, titles and item descriptions. Item numbers and your level keep Minecraft's own, and so do signs and names in the world.
+- **Calm full screens.** Titles have a thin soft edge and the score list lies on rounded glass. When you die, **Respawn** is the one blue button.
+- **A clear view.** The crosshair is one dot, the item in your hand is half its usual size, and flames stay at the bottom of the screen when you burn.
 - **A calm F3 page.** Position, direction, biome and FPS first. The rest opens when you ask for it.
+
+![While playing: a title, a score list on rounded glass, the chat, the armour, hearts and hotbar](docs/assets/playing.jpg)
 
 ![Four pieces of armour, hearts, hunger, the blue XP bar and the hotbar](docs/assets/hotbar.jpg)
 
@@ -41,13 +44,15 @@
 You need Minecraft 26.4.1 with Fabric. Vitrum was made for and tested with [OneClient](https://polyfrost.org), a free launcher that sets up Fabric and Fabric API for you.
 
 1. Install OneClient, make a version with Minecraft 26.4.1 and Fabric, and start it once.
-2. Download `vitrum-1.0.0.jar` and `Vitrum.zip` from [Releases](https://github.com/Extinxi/vitrum/releases/latest). Don't unpack them.
+2. Download `vitrum-1.1.0.jar` and `Vitrum.zip` from [Releases](https://github.com/Extinxi/vitrum/releases/latest). Don't unpack them.
 3. Open that version in OneClient and press the folder button next to **Launch**. The game's folder opens.
-4. Put `vitrum-1.0.0.jar` in the folder `mods`, and `Vitrum.zip` in the folder `resourcepacks`.
+4. Put `vitrum-1.1.0.jar` in the folder `mods`, and `Vitrum.zip` in the folder `resourcepacks`.
 5. Start the game. Open **Options > Resource Packs**, move Vitrum to the right side and put it at the top.
 6. Set **GUI Scale** to 3 in **Video Settings** if your screen is 1920 x 1080. The pictures are drawn for that size.
 
 Use both files. With only the pack there is no armour row, and dark text on the glass is hard to read.
+
+**A tidier chat (if you like):** [Chatting](https://modrinth.com/mod/chatting) is made by the people behind OneClient and works with Vitrum. It lets new messages glide in and lets you choose how long they stay. For the look in the pictures, set its background colours to fully transparent and the fade time to 6 seconds.
 
 **Another launcher?** The same two files go in the same two folders of any Fabric setup that has [Fabric API](https://modrinth.com/mod/fabric-api). That should work, but it has not been tested.
 
@@ -61,7 +66,7 @@ Press F3 as usual. The up and down arrows choose a heading, right opens it and l
 
 ## Is it fair?
 
-Vitrum gives no advantage. It adds no map, no zoom and no information the game hides, and it changes nothing on the server. If a server turns off coordinates, the game's own short F3 page is shown. Servers make their own rules about mods, so check them if you are unsure.
+Vitrum only changes how things look. It adds no map, no zoom and no information the game hides, and it changes nothing on the server. Lower flames and smaller items do leave more of the screen free, as many popular resource packs do. If a server turns off coordinates, the game's own short F3 page is shown. Servers make their own rules about mods, so check them if you are unsure.
 
 ## Update or remove
 
@@ -74,11 +79,11 @@ All of it in Minecraft 26.4.1 in OneClient on Windows, at 1920 x 1080 and GUI sc
 
 | Checked | How |
 | --- | --- |
-| Crafting table, enchanting table, chest, furnace, villager, death screen, advancements, statistics and F3 page | Opened in the game with this version and looked at in full-size pictures |
-| Inventory, recipe book, crafter, brewing stand, anvil, smithing table, loom, stonecutter, grindstone, cartography table, hopper, dispenser, shulker box and large chest | The same way, in the build just before, with the same menu pictures |
+| Crafting table, enchanting table, chest, furnace, villager, recipe book, death screen, F3 page, titles, score list, chat, crosshair, items in the hand and flames | Opened in the game with this version and looked at in full-size pictures |
+| Inventory, advancements, statistics, crafter, brewing stand, anvil, smithing table, loom, stonecutter, grindstone, cartography table, hopper, dispenser, shulker box and large chest | The same way in an earlier build, before the new font. The menus themselves have not changed since |
 | Beacon, and the menu of a horse or donkey | Opened in an earlier build |
-| Clicking and moving items lands on the right place in the smaller menus | Tried in the game |
-| Chat, command list and emoji suggestions | Tried in the game. The emoji picker's own window has not been checked |
+| Clicking and moving items lands on the right place in the smaller menus | Tried in the game with this version |
+| Emoji picker, and hiding the interface with F1 before opening a world again | Tried in the game |
 | Other GUI scales and screen sizes, macOS, Linux, other launchers, other 26.4 versions | Not tested |
 
 ## Read more

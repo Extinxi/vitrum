@@ -1,4 +1,4 @@
-"""Builds vitrum-1.0.0.jar with plain javac, without Gradle.
+"""Builds vitrum-1.1.0.jar with plain javac, without Gradle.
 
     python mod/build.py [path/to/OneClient/metadata]
 
@@ -20,6 +20,6 @@ with tempfile.TemporaryDirectory() as t:
     shutil.copytree(here / 'res', out, dirs_exist_ok=True)
     for n in ('LICENSE.md', 'CREDITS.md'):
         if (here.parent / n).exists(): shutil.copy(here.parent / n, out / n)
-    jar = here.parent / 'vitrum-1.0.0.jar'
+    jar = here.parent / 'vitrum-1.1.0.jar'
     subprocess.run([str(kits[-1].with_name('jar' + exe)), '--create', '--file', str(jar), '-C', str(out), '.'], check=True)
 print(jar.name, jar.stat().st_size, 'bytes')

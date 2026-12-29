@@ -38,7 +38,7 @@ public final class Bars {
     }
 
     public static void level(GuiGraphicsExtractor g, Font font, int level) {
-        String s = Integer.toString(level);
+        net.minecraft.network.chat.Component s = Small.pixels(Integer.toString(level));
         int x = (g.guiWidth() - font.width(s)) / 2, y = g.guiHeight() - 38;
         g.text(font, s, x + 1, y, 0xFF000000, false);
         g.text(font, s, x - 1, y, 0xFF000000, false);

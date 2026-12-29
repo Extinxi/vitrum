@@ -28,12 +28,18 @@ The mod uses Fabric's mixins: small additions to the game's own drawing code. Th
 | `ChestMixin` | The frame around the places in a chest, which can have one to six rows |
 | `BookMixin`, `BannerMixin` | Place the enchanting book and the loom's banner correctly in the smaller menu |
 | `TitleMixin` | Dark text becomes white with a shadow, so it can be read on glass |
-| `ShadowMixin` | The thinner, darker shadow behind text |
-| `FontMixin`, `DeathMixin`, `ButtonMixin`, `ListMixin`, `AdvancementMixin` | The full screens: smooth letters, the blue button, dark glass behind the statistics and cleaner lines between advancements |
+| `TextMixin`, `FontMixin`, `ShadowMixin` | One smooth font in the whole interface, drawn sharp at the size it is shown, with a thinner and darker shadow |
+| `WorldMixin`, `WorldDrawMixin` | Keep Minecraft's letters on signs and names while the world is drawn |
+| `DeathMixin`, `ButtonMixin`, `ListMixin`, `AdvancementMixin` | The full screens: the blue button, dark glass behind the statistics and cleaner lines between advancements |
 | `ScreenMixin` | Blurs the world behind a menu |
-| `ChatMixin`, `ChatFillMixin`, `ChatTagMixin`, `ChatLiftMixin` | No boxes in the chat. Messages move up while a list is open, so nothing overlaps |
-| `Bars`, `HudMixin`, `XpMixin`, `LevelMixin` | The armour you wear, the XP bar and your level |
+| `ChatMixin`, `ChatFillMixin`, `ChatTagMixin`, `ChatLiftMixin`, `ChatSizeMixin`, `WrapMixin` | A smaller chat without boxes, with more air and straight lines. Messages move up while a list is open, so nothing overlaps |
+| `Bars`, `HudMixin`, `XpMixin`, `LevelMixin` | The armour you wear, the XP bar, your level, the score list and the big titles |
+| `Glass` | Rounded glass behind things the game draws as hard boxes |
+| `HandMixin`, `FireMixin` | Smaller items in your hand, and lower flames when you burn |
+| `HiddenMixin` | F1 hides the interface only until you leave the world, so the next one never looks broken |
 | `Page`, `Cards`, `Charts`, `Ui`, `OverlayMixin`, `MouseMixin` | The F3 page and its charts |
+
+The font works at the last step before text is drawn. By then the mod knows how large the letters will be on the screen, and picks a version of the font made for that size. That keeps small text sharp and big titles smooth.
 
 The armour row draws your real items. That is why a piece with an enchantment has the moving shine and other kinds of armour look right too.
 
@@ -49,7 +55,7 @@ python mod/build.py
 python pack/make.py path/to/26.4.1-0.20.1.jar
 ```
 
-`mod/build.py` makes `vitrum-1.0.0.jar`. On Windows it finds OneClient by itself. Otherwise, add the path to OneClient's `metadata` folder. The jar for `make.py` is in `metadata/versions/26.4.1-0.20.1`, and the result is `Vitrum.zip`.
+`mod/build.py` makes `vitrum-1.1.0.jar`. On Windows it finds OneClient by itself. Otherwise, add the path to OneClient's `metadata` folder. The jar for `make.py` is in `metadata/versions/26.4.1-0.20.1`, and the result is `Vitrum.zip`.
 
 ## When Minecraft updates
 
