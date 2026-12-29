@@ -55,7 +55,7 @@ python mod/build.py
 python pack/make.py path/to/26.4.1-0.20.1.jar
 ```
 
-`mod/build.py` makes `vitrum-1.1.0.jar`. On Windows it finds OneClient by itself. Otherwise, add the path to OneClient's `metadata` folder. The jar for `make.py` is in `metadata/versions/26.4.1-0.20.1`, and the result is `Vitrum.zip`.
+`mod/build.py` makes `vitrum-1.1.1.jar`. On Windows it finds OneClient by itself. Otherwise, add the path to OneClient's `metadata` folder. The jar for `make.py` is in `metadata/versions/26.4.1-0.20.1`, and the result is `Vitrum.zip`.
 
 ## When Minecraft updates
 

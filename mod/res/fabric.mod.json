@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "vitrum",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "name": "Vitrum",
   "description": "A glass look for Minecraft: smaller item menus, your real armour above the hearts, a thin XP bar, a clear chat and a simple F3 page.",
   "authors": ["Extinxi"],

@@ -1,6 +1,6 @@
 # Problems and fixes
 
-**The game doesn't start.** Check that you use Minecraft 26.4.1 and that Fabric API is in the `mods` folder. If it still fails, take `vitrum-1.1.0.jar` out. If the game starts without it, open an issue and name your other mods.
+**The game doesn't start.** Check that you use Minecraft 26.4.1 and that Fabric API is in the `mods` folder. If it still fails, take `vitrum-1.1.1.jar` out. If the game starts without it, open an issue and name your other mods.
 
 **Nothing has changed.** Look in **Options > Resource Packs**. Vitrum has to be on the right side. Then check that you put the files in the folder of the version you actually start: use the folder button next to **Launch**.
 

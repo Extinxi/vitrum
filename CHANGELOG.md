@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 (29 December 2026)
+
+- The crosshair is now a plain, clean dot. It stays white on grey stone, where it used to disappear
+
 ## 1.1.0 (29 December 2026)
 
 - One smooth font in the whole interface, also in the chat, item menus and descriptions

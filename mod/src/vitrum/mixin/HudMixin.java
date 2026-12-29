@@ -10,6 +10,7 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.TextColor;
 import net.minecraft.world.scores.Objective;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.Hud;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -87,4 +88,8 @@ abstract class HudMixin {
         }
         g.text(font, text, x, y, color, false);
     }
+
+    /** The dot is always white. The game mixes its crosshair with the colours behind it, which hides it on grey stone. */
+    @ModifyArg(method = "extractCrosshair", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphicsExtractor;blitSprite(Lnet/minecraft/client/gui/GuiPipeline;Lnet/minecraft/resources/Identifier;IIII)V", ordinal = 0), index = 0)
+    private GuiPipeline vitrum$dot(GuiPipeline mixed) { return GuiPipeline.TEXTURED; }
 }

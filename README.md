@@ -44,9 +44,9 @@
 You need Minecraft 26.4.1 with Fabric. Vitrum was made for and tested with [OneClient](https://polyfrost.org), a free launcher that sets up Fabric and Fabric API for you.
 
 1. Install OneClient, make a version with Minecraft 26.4.1 and Fabric, and start it once.
-2. Download `vitrum-1.1.0.jar` and `Vitrum.zip` from [Releases](https://github.com/Extinxi/vitrum/releases/latest). Don't unpack them.
+2. Download `vitrum-1.1.1.jar` and `Vitrum.zip` from [Releases](https://github.com/Extinxi/vitrum/releases/latest). Don't unpack them.
 3. Open that version in OneClient and press the folder button next to **Launch**. The game's folder opens.
-4. Put `vitrum-1.1.0.jar` in the folder `mods`, and `Vitrum.zip` in the folder `resourcepacks`.
+4. Put `vitrum-1.1.1.jar` in the folder `mods`, and `Vitrum.zip` in the folder `resourcepacks`.
 5. Start the game. Open **Options > Resource Packs**, move Vitrum to the right side and put it at the top.
 6. Set **GUI Scale** to 3 in **Video Settings** if your screen is 1920 x 1080. The pictures are drawn for that size.
 
